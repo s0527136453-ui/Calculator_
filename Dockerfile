@@ -4,4 +4,4 @@ COPY requirements.txt
 
 RUN pip install -r requirements.txt
 COPY calculator.py .
-CMD ["python", "calculator.py", "add", "4", "5"]
+CMD ["python", "calculator.py", "add", "4", "6"]
