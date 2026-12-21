@@ -41,3 +41,17 @@ jobs:
 
       - name: Run tests with coverage
         run: pytest --cov=calculator
+
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        puthon-version: "3.13"
+    - name: Install dependencies
+      run: pip install -r requirements.txt
+    - name: Run integration tests
+      run: pytest test_cli.py
